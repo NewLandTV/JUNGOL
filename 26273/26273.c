@@ -3,7 +3,7 @@
 
 int main(void)
 {
-    int i, j;
+    int i;
     int n;
     char s[101];
     int sum;
@@ -11,22 +11,19 @@ int main(void)
 
     scanf("%d", &n);
 
-    for (i = 0; i < n; i++)
+    while (n--)
     {
         scanf("%s", s);
 
-        for (j = 0; j < strlen(s); j++)
+        for (sum = i = 0; i < strlen(s); i++)
         {
-            sum += s[j];
+            sum += s[i];
         }
         
         c[sum % 3]++;
     }
-
-    for (i = 0; i < 3; i++)
-    {
-        printf("%d ", c[i]);
-    }
+    
+    printf("%d %d %d", c[0], c[1], c[2]);
 
     return 0;
 }
