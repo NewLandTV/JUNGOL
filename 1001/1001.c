@@ -14,7 +14,7 @@ int main(void)
             break;
         }
 
-        if (number > 1000 || leg > 4000)
+        if (number > 1000 || leg > 4000 || number < 0 || leg < 0)
         {
             printf("INPUT ERROR!\n");
 
